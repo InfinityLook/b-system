@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f172a">
+  <title>B-System</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">B-System</div>
+    <button id="installBtn" class="btn-secondary" hidden>Instalovat aplikaci</button>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>Vítej v B-Systemu</h1>
+      <p>Základní modul je připraven. Sem budeme postupně přidávat nástroje pro tvé podnikání.</p>
+    </section>
+
+    <section class="grid" id="modulesGrid">
+      <div class="card module">
+        <h3>Přehled</h3>
+        <p class="muted">Připraveno k napojení dat</p>
+      </div>
+      <div class="card module">
+        <h3>Rychlé akce</h3>
+        <p class="muted">Zatím žádné moduly</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
